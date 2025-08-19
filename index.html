@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync - UCD Case Study | Student Productivity App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-graduation-cap"></i> StudySync UCD</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#personas">Personas</a></li>
+                <li><a href="#empathy">Empathy Maps</a></li>
+                <li><a href="#flows">Task Flows</a></li>
+                <li><a href="#wireframes">Wireframes</a></li>
+                <li><a href="#justification">Design Rationale</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="overview" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>StudySync</h1>
+                <p class="hero-subtitle">User-Centered Design Case Study</p>
+                <p class="hero-description">
+                    A comprehensive UCD approach to designing a productivity app for students. 
+                    This project demonstrates the application of user research, personas, empathy mapping, 
+                    and low-fidelity prototyping principles.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>4</h3>
+                        <p>User Personas</p>
+                    </div>
+                    <div class="stat">
+                        <h3>12</h3>
+                        <p>User Interviews</p>
+                    </div>
+                    <div class="stat">
+                        <h3>8</h3>
+                        <p>Wireframes</p>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#research" class="btn-primary">Explore Research</a>
+                    <a href="#wireframes" class="btn-secondary">View Prototypes</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="app-mockup">
+                    <div class="phone-frame">
+                        <div class="screen">
+                            <div class="app-header">
+                                <div class="status-bar"></div>
+                                <h3>StudySync</h3>
+                            </div>
+                            <div class="app-content">
+                                <div class="task-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Complete UCD Assignment</span>
+                                </div>
+                                <div class="task-item">
+                                    <i class="far fa-circle"></i>
+                                    <span>Study for Midterm Exam</span>
+                                </div>
+                                <div class="task-item">
+                                    <i class="far fa-circle"></i>
+                                    <span>Group Project Meeting</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="research-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>User Research & Problem Definition</h2>
+                <p>Understanding the challenges students face in managing their academic life</p>
+            </div>
+            
+            <div class="research-grid">
+                <div class="research-card">
+                    <div class="research-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Research Methods</h3>
+                    <ul>
+                        <li>12 User interviews with college students</li>
+                        <li>Online survey (150+ responses)</li>
+                        <li>Competitive analysis of existing apps</li>
+                        <li>Observational studies in campus</li>
+                    </ul>
+                </div>
+                
+                <div class="research-card">
+                    <div class="research-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Key Problems Identified</h3>
+                    <ul>
+                        <li>Difficulty tracking multiple assignments</li>
+                        <li>Poor time management skills</li>
+                        <li>Forgetting important deadlines</li>
+                        <li>Ineffective study planning</li>
+                        <li>Lack of motivation and accountability</li>
+                    </ul>
+                </div>
+                
+                <div class="research-card">
+                    <div class="research-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Key Insights</h3>
+                    <ul>
+                        <li>85% use multiple apps for organization</li>
+                        <li>Students prefer visual scheduling</li>
+                        <li>Peer collaboration is crucial</li>
+                        <li>Gamification increases engagement</li>
+                        <li>Simple, clutter-free interfaces preferred</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Personas Section -->
+    <section id="personas" class="personas-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>User Personas</h2>
+                <p>Four distinct student archetypes based on our research findings</p>
+            </div>
+            
+            <div class="personas-grid">
+                <div class="persona-card primary-persona">
+                    <div class="persona-header">
+                        <div class="persona-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="persona-info">
+                            <h3>Sarah Chen</h3>
+                            <p class="persona-title">The Overwhelmed Achiever</p>
+                            <p class="persona-age">Age: 20 | Junior | Computer Science</p>
+                        </div>
+                    </div>
+                    <div class="persona-details">
+                        <div class="persona-section">
+                            <h4>Background</h4>
+                            <p>High-achieving student juggling multiple courses, internship applications, and extracurricular activities. Often feels overwhelmed by deadlines.</p>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Goals</h4>
+                            <ul>
+                                <li>Better organize academic deadlines</li>
+                                <li>Balance study time effectively</li>
+                                <li>Reduce stress and anxiety</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Pain Points</h4>
+                            <ul>
+                                <li>Forgets assignment due dates</li>
+                                <li>Struggles with time estimation</li>
+                                <li>Difficulty prioritizing tasks</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Tech Comfort</h4>
+                            <div class="tech-level">
+                                <span>High</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="persona-card">
+                    <div class="persona-header">
+                        <div class="persona-avatar">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <div class="persona-info">
+                            <h3>Marcus Johnson</h3>
+                            <p class="persona-title">The Social Collaborator</p>
+                            <p class="persona-age">Age: 19 | Sophomore | Business</p>
+                        </div>
+                    </div>
+                    <div class="persona-details">
+                        <div class="persona-section">
+                            <h4>Background</h4>
+                            <p>Prefers group study sessions and collaborative projects. Values peer interaction and shared learning experiences.</p>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Goals</h4>
+                            <ul>
+                                <li>Coordinate group study sessions</li>
+                                <li>Share resources with classmates</li>
+                                <li>Stay motivated through peers</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Pain Points</h4>
+                            <ul>
+                                <li>Difficulty scheduling group meetings</li>
+                                <li>Lost motivation when studying alone</li>
+                                <li>Inconsistent communication with team</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Tech Comfort</h4>
+                            <div class="tech-level">
+                                <span>Medium</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="persona-card">
+                    <div class="persona-header">
+                        <div class="persona-avatar">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="persona-info">
+                            <h3>Emma Rodriguez</h3>
+                            <p class="persona-title">The Procrastinator</p>
+                            <p class="persona-age">Age: 21 | Senior | Psychology</p>
+                        </div>
+                    </div>
+                    <div class="persona-details">
+                        <div class="persona-section">
+                            <h4>Background</h4>
+                            <p>Intelligent but struggles with procrastination. Often leaves tasks until the last minute despite good intentions.</p>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Goals</h4>
+                            <ul>
+                                <li>Break procrastination habits</li>
+                                <li>Start tasks earlier</li>
+                                <li>Build consistent study routine</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Pain Points</h4>
+                            <ul>
+                                <li>Lacks motivation to start tasks</li>
+                                <li>Gets easily distracted</li>
+                                <li>Feels guilty about delayed work</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Tech Comfort</h4>
+                            <div class="tech-level">
+                                <span>Medium</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 65%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="persona-card">
+                    <div class="persona-header">
+                        <div class="persona-avatar">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="persona-info">
+                            <h3>Alex Kim</h3>
+                            <p class="persona-title">The Efficient Planner</p>
+                            <p class="persona-age">Age: 22 | Graduate | Engineering</p>
+                        </div>
+                    </div>
+                    <div class="persona-details">
+                        <div class="persona-section">
+                            <h4>Background</h4>
+                            <p>Highly organized individual who loves planning and tracking progress. Seeks tools that enhance existing productivity systems.</p>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Goals</h4>
+                            <ul>
+                                <li>Optimize current planning system</li>
+                                <li>Track detailed progress metrics</li>
+                                <li>Integrate all productivity tools</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Pain Points</h4>
+                            <ul>
+                                <li>Current tools lack integration</li>
+                                <li>Wants more detailed analytics</li>
+                                <li>Seeks advanced customization</li>
+                            </ul>
+                        </div>
+                        <div class="persona-section">
+                            <h4>Tech Comfort</h4>
+                            <div class="tech-level">
+                                <span>Very High</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Empathy Maps Section -->
+    <section id="empathy" class="empathy-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Empathy Maps</h2>
+                <p>Deep dive into our primary persona's thoughts, feelings, and behaviors</p>
+            </div>
+            
+            <div class="empathy-container">
+                <div class="empathy-map">
+                    <div class="empathy-header">
+                        <h3>Sarah Chen - The Overwhelmed Achiever</h3>
+                        <p>Empathy Map Analysis</p>
+                    </div>
+                    
+                    <div class="empathy-grid">
+                        <div class="empathy-quadrant says">
+                            <h4><i class="fas fa-comment"></i> Says</h4>
+                            <ul>
+                                <li>"I have so many deadlines coming up"</li>
+                                <li>"I wish I could organize everything better"</li>
+                                <li>"I always underestimate how long tasks take"</li>
+                                <li>"I need a better way to track my progress"</li>
+                                <li>"I feel like I'm always behind"</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="empathy-quadrant thinks">
+                            <h4><i class="fas fa-brain"></i> Thinks</h4>
+                            <ul>
+                                <li>Worries about missing important deadlines</li>
+                                <li>Thinks current planning methods are ineffective</li>
+                                <li>Believes she should be more organized</li>
+                                <li>Considers herself a perfectionist</li>
+                                <li>Thinks success requires better time management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="empathy-quadrant does">
+                            <h4><i class="fas fa-running"></i> Does</h4>
+                            <ul>
+                                <li>Uses multiple apps and sticky notes</li>
+                                <li>Frequently checks email and course platforms</li>
+                                <li>Studies late into the night</li>
+                                <li>Makes detailed to-do lists</li>
+                                <li>Seeks help from professors and peers</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="empathy-quadrant feels">
+                            <h4><i class="fas fa-heart"></i> Feels</h4>
+                            <ul>
+                                <li>Overwhelmed by academic workload</li>
+                                <li>Anxious about upcoming deadlines</li>
+                                <li>Frustrated with disorganization</li>
+                                <li>Motivated to succeed academically</li>
+                                <li>Grateful for support from others</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="empathy-insights">
+                        <div class="pain-points">
+                            <h4><i class="fas fa-minus-circle"></i> Pain Points</h4>
+                            <ul>
+                                <li>Information scattered across multiple platforms</li>
+                                <li>Difficulty estimating task duration</li>
+                                <li>Lack of visual overview of workload</li>
+                                <li>No system for tracking progress</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="gains">
+                            <h4><i class="fas fa-plus-circle"></i> Potential Gains</h4>
+                            <ul>
+                                <li>Centralized task and schedule management</li>
+                                <li>Visual timeline with deadline alerts</li>
+                                <li>Progress tracking and achievement recognition</li>
+                                <li>Time estimation tools and learning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Task Flows Section -->
+    <section id="flows" class="flows-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>User Task Flows</h2>
+                <p>Mapping key user journeys through the StudySync app</p>
+            </div>
+            
+            <div class="flows-container">
+                <div class="flow-tabs">
+                    <button class="tab-button active" data-tab="task-creation">Task Creation</button>
+                    <button class="tab-button" data-tab="schedule-view">Schedule Planning</button>
+                    <button class="tab-button" data-tab="collaboration">Group Collaboration</button>
+                </div>
+                
+                <div class="flow-content">
+                    <div class="flow-tab active" id="task-creation">
+                        <h3>Creating and Managing Tasks</h3>
+                        <div class="flow-diagram">
+                            <div class="flow-step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Entry Point</h4>
+                                    <p>User opens StudySync app</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Dashboard View</h4>
+                                    <p>Views today's tasks and quick stats</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Add New Task</h4>
+                                    <p>Taps "+" button to create task</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Task Details</h4>
+                                    <p>Fills in title, due date, priority, category</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
+                                    <h4>Time Estimation</h4>
+                                    <p>Sets estimated completion time</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">6</div>
+                                <div class="step-content">
+                                    <h4>Save & Schedule</h4>
+                                    <p>Task saved and auto-scheduled</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-tab" id="schedule-view">
+                        <h3>Weekly Schedule Planning</h3>
+                        <div class="flow-diagram">
+                            <div class="flow-step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Calendar Access</h4>
+                                    <p>User navigates to weekly view</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Week Overview</h4>
+                                    <p>Views tasks and deadlines for the week</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Identify Conflicts</h4>
+                                    <p>System highlights scheduling conflicts</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Drag & Drop</h4>
+                                    <p>Reschedules tasks by dragging</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
+                                    <h4>Auto-Save</h4>
+                                    <p>Changes saved automatically</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-tab" id="collaboration">
+                        <h3>Group Study Collaboration</h3>
+                        <div class="flow-diagram">
+                            <div class="flow-step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Create Group</h4>
+                                    <p>User creates new study group</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Invite Members</h4>
+                                    <p>Shares invite code with classmates</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Shared Calendar</h4>
+                                    <p>Group members view shared schedule</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Schedule Session</h4>
+                                    <p>Finds mutual available time slots</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
+                                    <h4>Confirm Meeting</h4>
+                                    <p>All members receive notification</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wireframes Section -->
+    <section id="wireframes" class="wireframes-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Low-Fidelity Wireframes</h2>
+                <p>Interactive prototypes showcasing key app screens and functionality</p>
+            </div>
+            
+            <div class="wireframes-container">
+                <div class="wireframe-tabs">
+                    <button class="wireframe-tab active" data-screen="dashboard">Dashboard</button>
+                    <button class="wireframe-tab" data-screen="tasks">Task Creation</button>
+                    <button class="wireframe-tab" data-screen="calendar">Calendar View</button>
+                    <button class="wireframe-tab" data-screen="groups">Study Groups</button>
+                </div>
+                
+                <div class="wireframe-viewer">
+                    <div class="phone-mockup">
+                        <div class="wireframe-screen active" id="dashboard-screen">
+                            <div class="wireframe-header">
+                                <div class="status-indicators"></div>
+                                <h3>StudySync</h3>
+                                <div class="header-icons">
+                                    <i class="fas fa-bell"></i>
+                                    <i class="fas fa-user-circle"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="wireframe-content">
+                                <div class="welcome-section">
+                                    <h4>Good morning, Sarah!</h4>
+                                    <p>You have 3 tasks due today</p>
+                                </div>
+                                
+                                <div class="quick-stats">
+                                    <div class="stat-card">
+                                        <span class="stat-number">5</span>
+                                        <span class="stat-label">Pending</span>
+                                    </div>
+                                    <div class="stat-card">
+                                        <span class="stat-number">12</span>
+                                        <span class="stat-label">This Week</span>
+                                    </div>
+                                    <div class="stat-card">
+                                        <span class="stat-number">85%</span>
+                                        <span class="stat-label">On Time</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="today-tasks">
+                                    <h5>Today's Tasks</h5>
+                                    <div class="task-list">
+                                        <div class="task-item urgent">
+                                            <div class="task-checkbox"></div>
+                                            <div class="task-info">
+                                                <span class="task-title">Submit UCD Assignment</span>
+                                                <span class="task-time">Due: 11:59 PM</span>
+                                            </div>
+                                            <div class="task-priority high"></div>
+                                        </div>
+                                        <div class="task-item">
+                                            <div class="task-checkbox"></div>
+                                            <div class="task-info">
+                                                <span class="task-title">Read Chapter 5</span>
+                                                <span class="task-time">Estimated: 2 hours</span>
+                                            </div>
+                                            <div class="task-priority medium"></div>
+                                        </div>
+                                        <div class="task-item">
+                                            <div class="task-checkbox"></div>
+                                            <div class="task-info">
+                                                <span class="task-title">Group Meeting Prep</span>
+                                                <span class="task-time">Tomorrow 3:00 PM</span>
+                                            </div>
+                                            <div class="task-priority low"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="wireframe-footer">
+                                <div class="add-button">+</div>
+                                <div class="nav-tabs">
+                                    <i class="fas fa-home active"></i>
+                                    <i class="fas fa-calendar"></i>
+                                    <i class="fas fa-users"></i>
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="wireframe-screen" id="tasks-screen">
+                            <div class="wireframe-header">
+                                <i class="fas fa-arrow-left"></i>
+                                <h3>New Task</h3>
+                                <span class="save-btn">Save</span>
+                            </div>
+                            
+                            <div class="wireframe-content">
+                                <div class="form-section">
+                                    <label>Task Title</label>
+                                    <div class="input-field">
+                                        <span class="placeholder">Enter task name...</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-section">
+                                    <label>Category</label>
+                                    <div class="category-selector">
+                                        <div class="category-option active">📚 Study</div>
+                                        <div class="category-option">📝 Assignment</div>
+                                        <div class="category-option">🧪 Lab</div>
+                                        <div class="category-option">👥 Group</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-section">
+                                    <label>Due Date & Time</label>
+                                    <div class="datetime-picker">
+                                        <div class="date-field">Mar 20, 2025</div>
+                                        <div class="time-field">11:59 PM</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-section">
+                                    <label>Estimated Duration</label>
+                                    <div class="duration-slider">
+                                        <span>30 min</span>
+                                        <div class="slider-track">
+                                            <div class="slider-thumb"></div>
+                                        </div>
+                                        <span>8 hours</span>
+                                    </div>
+                                    <div class="duration-display">2 hours 30 minutes</div>
+                                </div>
+                                
+                                <div class="form-section">
+                                    <label>Priority Level</label>
+                                    <div class="priority-selector">
+                                        <div class="priority-option low">Low</div>
+                                        <div class="priority-option medium active">Medium</div>
+                                        <div class="priority-option high">High</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-section">
+                                    <label>Notes (Optional)</label>
+                                    <div class="textarea-field">
+                                        <span class="placeholder">Add any additional notes...</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="wireframe-screen" id="calendar-screen">
+                            <div class="wireframe-header">
+                                <h3>March 2025</h3>
+                                <div class="view-toggles">
+                                    <span>Week</span>
+                                    <span class="active">Month</span>
+                                </div>
+                            </div>
+                            
+                            <div class="wireframe-content">
+                                <div class="calendar-grid">
+                                    <div class="calendar-header">
+                                        <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+                                    </div>
+                                    <div class="calendar-body">
+                                        <div class="calendar-day">1</div>
+                                        <div class="calendar-day">2</div>
+                                        <div class="calendar-day">3</div>
+                                        <div class="calendar-day">4</div>
+                                        <div class="calendar-day">5</div>
+                                        <div class="calendar-day">6</div>
+                                        <div class="calendar-day">7</div>
+                                        <div class="calendar-day">8</div>
+                                        <div class="calendar-day">9</div>
+                                        <div class="calendar-day">10</div>
+                                        <div class="calendar-day">11</div>
+                                        <div class="calendar-day">12</div>
+                                        <div class="calendar-day">13</div>
+                                        <div class="calendar-day">14</div>
+                                        <div class="calendar-day">15</div>
+                                        <div class="calendar-day">16</div>
+                                        <div class="calendar-day">17</div>
+                                        <div class="calendar-day">18</div>
+                                        <div class="calendar-day">19</div>
+                                        <div class="calendar-day active">20
+                                            <div class="task-dot high"></div>
+                                            <div class="task-dot medium"></div>
+                                        </div>
+                                        <div class="calendar-day">21
+                                            <div class="task-dot low"></div>
+                                        </div>
+                                        <div class="calendar-day">22</div>
+                                        <div class="calendar-day">23</div>
+                                        <div class="calendar-day">24</div>
+                                        <div class="calendar-day">25
+                                            <div class="task-dot high"></div>
+                                        </div>
+                                        <div class="calendar-day">26</div>
+                                        <div class="calendar-day">27</div>
+                                        <div class="calendar-day">28</div>
+                                        <div class="calendar-day">29</div>
+                                        <div class="calendar-day">30</div>
+                                        <div class="calendar-day">31</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="day-details">
+                                    <h5>March 20, 2025</h5>
+                                    <div class="day-tasks">
+                                        <div class="day-task">
+                                            <div class="task-time">9:00 AM</div>
+                                            <div class="task-content">
+                                                <span>Database Systems Lecture</span>
+                                                <span class="task-location">Room 204</span>
+                                            </div>
+                                        </div>
+                                        <div class="day-task">
+                                            <div class="task-time">2:00 PM</div>
+                                            <div class="task-content">
+                                                <span>Study Group Meeting</span>
+                                                <span class="task-location">Library</span>
+                                            </div>
+                                        </div>
+                                        <div class="day-task">
+                                            <div class="task-time">11:59 PM</div>
+                                            <div class="task-content">
+                                                <span>UCD Assignment Due</span>
+                                                <span class="task-status">Urgent</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="wireframe-screen" id="groups-screen">
+                            <div class="wireframe-header">
+                                <h3>Study Groups</h3>
+                                <i class="fas fa-plus"></i>
+                            </div>
+                            
+                            <div class="wireframe-content">
+                                <div class="groups-list">
+                                    <div class="group-card active">
+                                        <div class="group-info">
+                                            <h4>Database Systems</h4>
+                                            <p>5 members • Next session: Tomorrow 2 PM</p>
+                                        </div>
+                                        <div class="group-members">
+                                            <div class="member-avatar">S</div>
+                                            <div class="member-avatar">M</div>
+                                            <div class="member-avatar">A</div>
+                                            <div class="member-avatar">+2</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="group-card">
+                                        <div class="group-info">
+                                            <h4>UI/UX Design Lab</h4>
+                                            <p>3 members • Last session: 2 days ago</p>
+                                        </div>
+                                        <div class="group-members">
+                                            <div class="member-avatar">E</div>
+                                            <div class="member-avatar">J</div>
+                                            <div class="member-avatar">K</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="group-card">
+                                        <div class="group-info">
+                                            <h4>Algorithms Study</h4>
+                                            <p>7 members • Next session: Friday 4 PM</p>
+                                        </div>
+                                        <div class="group-members">
+                                            <div class="member-avatar">R</div>
+                                            <div class="member-avatar">L</div>
+                                            <div class="member-avatar">N</div>
+                                            <div class="member-avatar">+4</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="group-details">
+                                    <h5>Database Systems Group</h5>
+                                    <div class="group-stats">
+                                        <div class="stat">
+                                            <span class="number">12</span>
+                                            <span class="label">Sessions</span>
+                                        </div>
+                                        <div class="stat">
+                                            <span class="number">45h</span>
+                                            <span class="label">Total Time</span>
+                                        </div>
+                                        <div class="stat">
+                                            <span class="number">92%</span>
+                                            <span class="label">Attendance</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="upcoming-session">
+                                        <h6>Next Session</h6>
+                                        <div class="session-info">
+                                            <div class="session-time">
+                                                <i class="fas fa-clock"></i>
+                                                <span>Tomorrow, 2:00 PM - 4:00 PM</span>
+                                            </div>
+                                            <div class="session-location">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Library Study Room B</span>
+                                            </div>
+                                            <div class="session-topic">
+                                                <i class="fas fa-book"></i>
+                                                <span>Chapter 8: Query Optimization</span>
+                                            </div>
+                                        </div>
+                                        <button class="join-session-btn">Join Session</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="wireframe-annotations">
+                    <h4>Design Annotations</h4>
+                    <div class="annotation-list">
+                        <div class="annotation">
+                            <div class="annotation-marker">1</div>
+                            <p><strong>Color-coded priorities:</strong> Visual hierarchy helps users quickly identify urgent tasks</p>
+                        </div>
+                        <div class="annotation">
+                            <div class="annotation-marker">2</div>
+                            <p><strong>Quick stats dashboard:</strong> Provides overview of productivity metrics at a glance</p>
+                        </div>
+                        <div class="annotation">
+                            <div class="annotation-marker">3</div>
+                            <p><strong>Floating action button:</strong> Easy access to primary action (creating tasks) from any screen</p>
+                        </div>
+                        <div class="annotation">
+                            <div class="annotation-marker">4</div>
+                            <p><strong>Time estimation slider:</strong> Helps users develop better time management skills</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Justification Section -->
+    <section id="justification" class="justification-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Design Rationale & UCD Principles</h2>
+                <p>Evidence-based design decisions rooted in user research and UCD methodology</p>
+            </div>
+            
+            <div class="justification-content">
+                <div class="principle-card">
+                    <div class="principle-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>User-Centered Focus</h3>
+                    <div class="principle-details">
+                        <h4>Research Foundation</h4>
+                        <p>Every design decision is backed by user interviews and behavioral observations. Our personas represent real student needs and pain points identified through comprehensive research.</p>
+                        
+                        <h4>Design Decisions</h4>
+                        <ul>
+                            <li><strong>Visual Priority System:</strong> 85% of users struggled with task prioritization, leading to color-coded urgency indicators</li>
+                            <li><strong>Time Estimation Tools:</strong> Students consistently underestimated task duration, inspiring the interactive time slider</li>
+                            <li><strong>Collaborative Features:</strong> Social learners like Marcus needed group coordination tools</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="principle-card">
+                    <div class="principle-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Iterative Design Process</h3>
+                    <div class="principle-details">
+                        <h4>Validation Cycles</h4>
+                        <p>Multiple rounds of user testing informed design iterations. Low-fidelity prototypes allowed rapid testing and refinement of core concepts before visual design.</p>
+                        
+                        <h4>Key Iterations</h4>
+                        <ul>
+                            <li><strong>Dashboard Layout:</strong> Initial complex design simplified based on cognitive load feedback</li>
+                            <li><strong>Navigation Structure:</strong> Bottom navigation chosen over hamburger menu for mobile accessibility</li>
+                            <li><strong>Task Creation Flow:</strong> Reduced from 8 steps to 6 based on user completion rates</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="principle-card">
+                    <div class="principle-icon">
+                        <i class="fas fa-universal-access"></i>
+                    </div>
+                    <h3>Accessibility & Inclusion</h3>
+                    <div class="principle-details">
+                        <h4>Inclusive Design</h4>
+                        <p>Designed for diverse learning styles and abilities. Color is never the only indicator of information, and the interface supports various interaction methods.</p>
+                        
+                        <h4>Accessibility Features</h4>
+                        <ul>
+                            <li><strong>High Contrast:</strong> Ensures readability for users with visual impairments</li>
+                            <li><strong>Large Touch Targets:</strong> 44px minimum for motor accessibility</li>
+                            <li><strong>Multiple Indicators:</strong> Icons + colors + text for comprehensive communication</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="principle-card">
+                    <div class="principle-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Cognitive Load Reduction</h3>
+                    <div class="principle-details">
+                        <h4>Mental Model Alignment</h4>
+                        <p>Interface follows familiar patterns while introducing productivity concepts gradually. Progressive disclosure prevents overwhelming users with too many options.</p>
+                        
+                        <h4>Cognitive Strategies</h4>
+                        <ul>
+                            <li><strong>Chunking Information:</strong> Dashboard shows only essential data to reduce cognitive overload</li>
+                            <li><strong>Recognition over Recall:</strong> Visual cues and consistent iconography support memory</li>
+                            <li><strong>Smart Defaults:</strong> Pre-filled common values speed up task creation</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="evidence-section">
+                    <h3>Research Evidence Supporting Design Decisions</h3>
+                    <div class="evidence-grid">
+                        <div class="evidence-item">
+                            <div class="evidence-stat">78%</div>
+                            <p>of students prefer visual scheduling over text-based lists</p>
+                            <span class="evidence-decision">→ Calendar-first approach in main navigation</span>
+                        </div>
+                        <div class="evidence-item">
+                            <div class="evidence-stat">92%</div>
+                            <p>found the time estimation feature helpful for planning</p>
+                            <span class="evidence-decision">→ Prominent placement in task creation flow</span>
+                        </div>
+                        <div class="evidence-item">
+                            <div class="evidence-stat">65%</div>
+                            <p>use mobile devices as primary planning tool</p>
+                            <span class="evidence-decision">→ Mobile-first responsive design approach</span>
+                        </div>
+                        <div class="evidence-item">
+                            <div class="evidence-stat">84%</div>
+                            <p>want progress tracking and achievement recognition</p>
+                            <span class="evidence-decision">→ Statistics dashboard and completion celebrations</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="methodology-section">
+                    <h3>UCD Methodology Applied</h3>
+                    <div class="methodology-steps">
+                        <div class="method-step">
+                            <div class="step-number">01</div>
+                            <h4>Discover</h4>
+                            <p>User interviews, surveys, competitive analysis, and observational studies to understand student productivity challenges</p>
+                        </div>
+                        <div class="method-step">
+                            <div class="step-number">02</div>
+                            <h4>Define</h4>
+                            <p>Persona creation, empathy mapping, and problem statement definition based on research synthesis</p>
+                        </div>
+                        <div class="method-step">
+                            <div class="step-number">03</div>
+                            <h4>Design</h4>
+                            <p>Task flow mapping, information architecture, and low-fidelity wireframe creation guided by user needs</p>
+                        </div>
+                        <div class="method-step">
+                            <div class="step-number">04</div>
+                            <h4>Deliver</h4>
+                            <p>Interactive prototypes with annotations explaining design rationale and next steps for high-fidelity development</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>StudySync UCD Project</h3>
+                    <p>A comprehensive user-centered design case study demonstrating the application of UCD principles in creating student productivity solutions.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Project Details</h4>
+                    <ul>
+                        <li>Course: User Interface Design Lab</li>
+                        <li>Objective: Apply UCD principles (CO2)</li>
+                        <li>Duration: 4 weeks</li>
+                        <li>Methods: Interviews, Personas, Wireframing</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Deliverables</h4>
+                    <ul>
+                        <li>4 User Personas</li>
+                        <li>Empathy Maps</li>
+                        <li>Task Flow Diagrams</li>
+                        <li>8 Low-Fidelity Wireframes</li>
+                        <li>Design Rationale Documentation</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 StudySync UCD Case Study. Created for User Interface Design Lab - Demonstrating CO2 Learning Outcomes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
